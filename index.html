@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Training Academy</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI;
+}
+
+body{
+background:#f5f7fb;
+}
+
+/* Navbar */
+nav{
+background:#1e3a8a;
+color:white;
+padding:15px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+nav h2{
+font-weight:600;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-size:15px;
+}
+
+/* Hero */
+.hero{
+height:80vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+background:linear-gradient(120deg,#2563eb,#7c3aed);
+color:white;
+padding:40px;
+}
+
+.hero h1{
+font-size:42px;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:18px;
+margin-bottom:20px;
+}
+
+.btn{
+background:white;
+color:#2563eb;
+padding:12px 22px;
+border-radius:8px;
+text-decoration:none;
+font-weight:600;
+}
+
+/* Section */
+.section{
+padding:70px 40px;
+text-align:center;
+}
+
+.section h2{
+margin-bottom:40px;
+font-size:32px;
+}
+
+/* Courses */
+.courses{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:12px;
+box-shadow:0 8px 18px rgba(0,0,0,0.08);
+}
+
+.card h3{
+margin-bottom:10px;
+color:#2563eb;
+}
+
+/* About */
+.about{
+max-width:800px;
+margin:auto;
+color:#555;
+}
+
+/* Contact */
+.contact input,
+.contact textarea{
+width:100%;
+padding:12px;
+margin-bottom:15px;
+border-radius:8px;
+border:1px solid #ddd;
+}
+
+footer{
+background:#1e3a8a;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav>
+<h2>Trainify</h2>
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#courses">Courses</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<!-- Hero -->
+<div class="hero">
+<div>
+<h1>Upgrade Your Skills</h1>
+<p>Learn IT, Programming & Professional Courses</p>
+<a href="#courses" class="btn">Explore Courses</a>
+</div>
+</div>
+
+<!-- Courses -->
+<div class="section" id="courses">
+<h2>Our Courses</h2>
+
+<div class="courses">
+<div class="card">
+<h3>Web Development</h3>
+<p>HTML, CSS, JavaScript, React</p>
+</div>
+
+<div class="card">
+<h3>.NET Development</h3>
+<p>C#, ASP.NET Core, APIs</p>
+</div>
+
+<div class="card">
+<h3>Data Analytics</h3>
+<p>Excel, Power BI, SQL</p>
+</div>
+
+<div class="card">
+<h3>UI/UX Design</h3>
+<p>Figma, Design Systems</p>
+</div>
+</div>
+</div>
+
+<!-- About -->
+<div class="section">
+<h2>About Us</h2>
+<p class="about">
+We provide industry focused training with real projects, expert mentors,
+and placement support to help students build strong careers.
+</p>
+</div>
+
+<!-- Contact -->
+<div class="section" id="contact">
+<h2>Contact Us</h2>
+
+<div class="about contact">
+<input type="text" placeholder="Your Name">
+<input type="email" placeholder="Email">
+<textarea rows="4" placeholder="Message"></textarea>
+<a class="btn" href="#">Send Message</a>
+</div>
+</div>
+
+<footer>
+© 2026 Trainify Academy | All Rights Reserved
+</footer>
+
+</body>
+</html>
